@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T14:12:45.317Z",
+ "updated": "2026-11-30T15:02:09.403Z",
  "counts": {
   "AA": 414,
   "NA": 270,
@@ -1855,10 +1855,10 @@
    "day": 6,
    "time": "10:00",
    "endTime": "11:00",
-   "address": "Fourth Rd, Florida, Roodepoort, 1709, South Africa",
+   "address": "22 William Nicol St, Florida Park, Roodepoort, 1709, South Africa",
    "region": "Johannesburg ＆ West Rand Area",
-   "lat": -26.1777929,
-   "lng": 27.910456,
+   "lat": -26.1595271,
+   "lng": 27.9138281,
    "types": [],
    "notes": null,
    "online": false,
@@ -7814,12 +7814,16 @@
    "day": 6,
    "time": "09:00",
    "endTime": "10:00",
-   "address": "7 Carinus St, Kuils River, Cape Town, 7580, South Africa",
+   "address": "12 Carinus St, Kuils River, Cape Town, 7580, South Africa",
    "region": "Western Cape",
-   "lat": -33.9271836,
-   "lng": 18.678144,
-   "types": [],
-   "notes": "This is a closed meeting to addicts only. There is a meeting open to non-addicts and support members every last Saturday of the month. This means family members can join on the last Saturday of the month.",
+   "lat": -33.9270357,
+   "lng": 18.678174,
+   "types": [
+    "Closed",
+    "DISC",
+    "VAR"
+   ],
+   "notes": "Relaxed meeting with diverse membership and varied levels of clean time. Varying meeting format with the occasional milestone and birthday celebration.\n\nThe meeting room is straight ahead through the library entrance hall. Room opens around 8:30 AM, with coffee and tea available. Parking is best found on Van Der Stel Street or in the shopping center parking lot across from the library entrance.\n\nThis is a closed meeting for addicts only. There is a meeting open to non-addicts and support members every last Saturday of the month. This means family members can join on the last Saturday of the month.",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://na.org.za/wc/meetings/kuilsriver/"
@@ -8279,8 +8283,16 @@
    "region": "Western Cape",
    "lat": -33.8705651,
    "lng": 18.4989429,
-   "types": [],
-   "notes": null,
+   "types": [
+    "BT",
+    "Closed",
+    "JFT",
+    "LC",
+    "SPK",
+    "STEP",
+    "TRAD"
+   ],
+   "notes": "Literature-focused meeting with occasional speakers. Newcomers and old-timers welcome to attend and share.\n\nMeeting room opens at 7:10 PM. Come early and stick around for fellowship with tea, coffee, and snacks.\n\nThis is a closed meeting for addicts and those who think they have a drug problem. Friends, family, and visitors are welcome to attend the open meeting on the last Wednesday of the month.",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://na.org.za/wc/meetings/wednesdays-we-can/"
@@ -8664,7 +8676,7 @@
    "lat": -34.0503996,
    "lng": 18.4578814,
    "types": [
-    "BEG"
+    "DISC"
    ],
    "notes": "The meeting is open to non-addicts every first Monday of the month.\nNewcomer friendly, one and a half hour meeting with a break, tea and coffee.\n\n(Open: For addicts and non-addicts. Friends, family, and visitors are welcome.\nClosed: For addicts or those who think they may have a drug problem.)",
    "online": false,
