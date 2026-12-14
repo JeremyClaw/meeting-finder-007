@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T14:53:12.226Z",
+ "updated": "2026-12-14T20:33:47.524Z",
  "counts": {
-  "AA": 413,
-  "NA": 271,
+  "AA": 412,
+  "NA": 272,
   "CA": 43,
   "total": 727
  },
@@ -127,11 +127,11 @@
    "name": "Kings Kloof Krugersdorp Meeting",
    "day": 0,
    "time": "10:00",
-   "endTime": "12:00",
-   "address": "1 Wolf St, Paardeplaats 177 IQ, Krugersdorp, 1739, South Africa",
+   "endTime": "11:00",
+   "address": "2 Wolf St, Rant-En-Dal, Krugersdorp, 1751, South Africa",
    "region": "Johannesburg ＆ West Rand Area",
-   "lat": -26.0697044,
-   "lng": 27.7691724,
+   "lat": -26.0699899,
+   "lng": 27.7679508,
    "types": [
     "Open"
    ],
@@ -230,7 +230,7 @@
    "types": [
     "Open"
    ],
-   "notes": null,
+   "notes": "Please note that this group will be closed between 16 - 30 December 2026",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/we-agnostics"
@@ -338,10 +338,10 @@
    "day": 2,
    "time": "19:30",
    "endTime": "20:30",
-   "address": "12 Cadillac St, Copesville, Pietermaritzburg, 3201, South Africa",
+   "address": "Copesville Dr, Copesville, Pietermaritzburg, 3201, South Africa",
    "region": "KZN",
-   "lat": -29.5541984,
-   "lng": 30.4353051,
+   "lat": -29.5548032,
+   "lng": 30.4354031,
    "types": [
     "Open"
    ],
@@ -679,7 +679,7 @@
   {
    "id": "aa-2331",
    "fellowship": "AA",
-   "name": "Windsor",
+   "name": "Ferndale",
    "day": 5,
    "time": "19:15",
    "endTime": "20:45",
@@ -1467,7 +1467,7 @@
    "lat": -26.2929145,
    "lng": 27.9200637,
    "types": [],
-   "notes": null,
+   "notes": "Please note that this group will be closed from 20 - 27 December 2026 and on 3 January 2027",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/eldorado-park"
@@ -2260,7 +2260,7 @@
    "lat": -26.1883629,
    "lng": 27.9540195,
    "types": [],
-   "notes": null,
+   "notes": "Please note that this group will be closed on 25 December 2026 and 1 January 2027",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/coronationville"
@@ -2696,7 +2696,7 @@
    "types": [
     "Closed"
    ],
-   "notes": "2.8 kms from the Life Wilgeheuwel Hospital in Radiokop",
+   "notes": "Please note that this group will be closed on 25 December 2026",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/harveston"
@@ -2713,7 +2713,7 @@
    "lat": -26.0181584,
    "lng": 28.0246008,
    "types": [],
-   "notes": null,
+   "notes": "Please note that this group will be closed on 25 December 2026 and on 1 January 2027",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/lonehill-2"
@@ -3634,7 +3634,7 @@
    "types": [
     "Open"
    ],
-   "notes": "Kagyu Samye Dzong Randburg",
+   "notes": "Please note that this group will be closed from 24 - 31 December 2026",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/fellowship-of-the-spirit"
@@ -4000,7 +4000,7 @@
    "lat": -26.19244,
    "lng": 28.0329101,
    "types": [],
-   "notes": null,
+   "notes": "Please note that this group will be closed from 24 - 31 December 2026",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/whistle-stop"
@@ -4596,14 +4596,14 @@
    "fellowship": "AA",
    "name": "Kibler Park",
    "day": 3,
-   "time": "19:30",
-   "endTime": "20:30",
+   "time": "19:00",
+   "endTime": "20:00",
    "address": "Peggy Vera Rd, Kibler Park, Johannesburg South, 2091, South Africa",
    "region": "Johannesburg ＆ West Rand Area",
    "lat": -26.3098004,
    "lng": 28.0114671,
    "types": [],
-   "notes": null,
+   "notes": "Please note that this group will be closed between 16 - 30 December 2026\nand 6 - 13 January 2027.",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/kibler-park"
@@ -4950,7 +4950,7 @@
    "lat": -33.9130008,
    "lng": 18.5060149,
    "types": [],
-   "notes": null,
+   "notes": "MEETING IN RECESS TILL FURTHER NOTICE.",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/kensington-2"
@@ -5037,7 +5037,7 @@
    "lat": -26.0354488,
    "lng": 28.0073574,
    "types": [],
-   "notes": null,
+   "notes": "Please note that this group will be closed between 16 - 30 December 2026",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/sobriety-manor"
@@ -5391,23 +5391,6 @@
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/norwood"
-  },
-  {
-   "id": "aa-1532",
-   "fellowship": "AA",
-   "name": "Copesville",
-   "day": 2,
-   "time": "19:30",
-   "endTime": "20:30",
-   "address": "35 Badrudeen Rd, Northdale, Pietermaritzburg, 3201, South Africa",
-   "region": "KZN",
-   "lat": -29.5643959,
-   "lng": 30.3955894,
-   "types": [],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/copesville"
   },
   {
    "id": "aa-1534",
@@ -7136,7 +7119,7 @@
    "lat": -26.1534961,
    "lng": 27.8870002,
    "types": [],
-   "notes": null,
+   "notes": "Please note that this group will be closed from 28 December 2026 until 4 January 2027",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://aasouthafrica.org.za/meetings-list/#/florida"
@@ -8250,7 +8233,7 @@
    "lat": -33.92816,
    "lng": 18.4526942,
    "types": [],
-   "notes": null,
+   "notes": "HOLIDAY SEASON MEETING CHANGES 2026:\n\nUnfortunately, no meeting on 16 &amp; 23 December, 2026",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://na.org.za/wc/meetings/woodstock-meeting/"
@@ -8449,7 +8432,7 @@
    "types": [
     "Closed"
    ],
-   "notes": "Kalk Bay Changing Tides is a closed meeting for addicts or those who think they may have a drug problem.\nJoin us to celebrate in the gift of recovery in this beautiful meeting that has been running for over 25 years.",
+   "notes": "HOLIDAY SEASON VENUE CHANGE:\n\n22 December, 2026 - 12 January, 2027\n\nLOCATION: Mountain View Baptist Church, 24 Service Road, Muizenberg\n\nMEETING TIME:\n\n- 22 &amp; 29 December: 19:00\n- 05 &amp; 12 January: 19:15\n\nKalk Bay Changing Tides is a closed meeting for addicts or those who think they may have a drug problem.\nJoin us to celebrate in the gift of recovery in this beautiful meeting that has been running for over 25 years.",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://na.org.za/wc/meetings/kalk-bay/"
@@ -8982,9 +8965,10 @@
    "lat": -26.1449631,
    "lng": 28.0255828,
    "types": [
-    "BEG"
+    "BEG",
+    "TC"
    ],
-   "notes": "Meeting Closed for the Festive Season",
+   "notes": "Meeting Closed for the Festive Season - To reopen at this venue from 3rd of January 2027",
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://na.org.za/jhb/meetings/parkhurst-sunday-1800/"
@@ -9026,22 +9010,21 @@
   {
    "id": "na-jhb-5210",
    "fellowship": "NA",
-   "name": "Parkhurst - Sunday - 15:00",
+   "name": "Parkhurst - Sunday - 16:00",
    "day": 0,
-   "time": "15:00",
-   "endTime": "16:00",
+   "time": "16:00",
+   "endTime": "17:00",
    "address": "12th St & 5th Ave, Parkhurst, Randburg, 2193, South Africa",
    "region": "Johannesburg",
    "lat": -26.1385847,
    "lng": 28.0155925,
    "types": [
-    "BEG",
-    "TC"
+    "BEG"
    ],
    "notes": "Parkhurst Recreation Centre (Tennis Clubhouse, opposite the tennis courts).",
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/jhb/meetings/parkhurst-wednesday-1500/"
+   "sourceUrl": "https://na.org.za/jhb/meetings/parkhurst-wednesday-1600/"
   },
   {
    "id": "na-jhb-5209",
@@ -9601,11 +9584,13 @@
    "day": 4,
    "time": "19:30",
    "endTime": "20:30",
-   "address": "10 Tehore Rd, Mulbarton, Johannesburg South, 2059, South Africa",
+   "address": "8 Tehore Rd, Mulbarton, Johannesburg South, 2059, South Africa",
    "region": "Johannesburg",
-   "lat": -26.2976865,
-   "lng": 28.0516678,
-   "types": [],
+   "lat": -26.297744,
+   "lng": 28.0520454,
+   "types": [
+    "Open"
+   ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
@@ -10660,6 +10645,28 @@
    "sourceUrl": "https://na.org.za/jhb/meetings/senaone-soweto-monday-1800/"
   },
   {
+   "id": "na-kzn-9126",
+   "fellowship": "NA",
+   "name": "Umgeni Park",
+   "day": 5,
+   "time": "19:30",
+   "endTime": "20:30",
+   "address": "45 Prospect Hall Rd, Prospect Hall, Durban North, 4051, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.8026512,
+   "lng": 31.0367992,
+   "types": [
+    "Open",
+    "SPK",
+    "TOP",
+    "English"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/umgeni-park/"
+  },
+  {
    "id": "na-kzn-9062",
    "fellowship": "NA",
    "name": "Chatsworth Friday",
@@ -10720,45 +10727,24 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/buffelsdale-wednesday-meeting/"
   },
   {
-   "id": "na-kzn-8974",
+   "id": "na-kzn-8969",
    "fellowship": "NA",
-   "name": "Morningside Sunday",
+   "name": "Park Rynie Sunday",
    "day": 0,
-   "time": "18:30",
-   "endTime": "19:30",
-   "address": "3 Lumsden Cres, Morningside, Berea, 4001, South Africa",
+   "time": "16:30",
+   "endTime": "17:30",
+   "address": "512 2nd St, Park Rynie, 4182, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.8220348,
-   "lng": 31.0105328,
+   "lat": -30.3094934,
+   "lng": 30.7422101,
    "types": [
-    "LC",
-    "Open",
-    "TRAD"
+    "JFT",
+    "Open"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/overport-sunday/"
-  },
-  {
-   "id": "na-kzn-8972",
-   "fellowship": "NA",
-   "name": "Tongaat Sunday",
-   "day": 0,
-   "time": "18:00",
-   "endTime": "19:00",
-   "address": "2 Canary Cres, Buffelsdale, oThongathi, 4401, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -29.5816766,
-   "lng": 31.0940125,
-   "types": [
-    "Open",
-    "TOP"
-   ],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/tongaat-sunday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/park-rynie-sunday/"
   },
   {
    "id": "na-kzn-8971",
@@ -10783,36 +10769,16 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/merebank-sunday/"
   },
   {
-   "id": "na-kzn-8969",
+   "id": "na-kzn-8972",
    "fellowship": "NA",
-   "name": "Park Rynie Sunday",
+   "name": "Tongaat Sunday",
    "day": 0,
-   "time": "16:30",
-   "endTime": "17:30",
-   "address": "512 2nd St, Park Rynie, 4182, South Africa",
+   "time": "18:00",
+   "endTime": "19:00",
+   "address": "2 Canary Cres, Buffelsdale, oThongathi, 4401, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -30.3094934,
-   "lng": 30.7422101,
-   "types": [
-    "JFT",
-    "Open"
-   ],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/park-rynie-sunday/"
-  },
-  {
-   "id": "na-kzn-8967",
-   "fellowship": "NA",
-   "name": "Hillcrest Sunday",
-   "day": 0,
-   "time": "16:00",
-   "endTime": "17:00",
-   "address": "1A Old Main Rd, Hilldene, Hillcrest, 3610, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -29.7889828,
-   "lng": 30.7746791,
+   "lat": -29.5816766,
+   "lng": 31.0940125,
    "types": [
     "Open",
     "TOP"
@@ -10820,27 +10786,49 @@
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/hillcrest-sunday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/tongaat-sunday/"
   },
   {
-   "id": "na-kzn-8966",
+   "id": "na-kzn-8974",
    "fellowship": "NA",
-   "name": "Phoenix Sunday",
+   "name": "Morningside Sunday",
    "day": 0,
-   "time": "11:30",
-   "endTime": "12:30",
-   "address": "132, 134 Southbury Ave, Eastbury, Phoenix, 4068, South Africa",
+   "time": "18:30",
+   "endTime": "19:30",
+   "address": "3 Lumsden Cres, Morningside, Berea, 4001, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.7073477,
-   "lng": 31.0270361,
+   "lat": -29.8220348,
+   "lng": 31.0105328,
    "types": [
-    "JFT",
-    "Open"
+    "LC",
+    "Open",
+    "TRAD"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/phoenix-sunday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/overport-sunday/"
+  },
+  {
+   "id": "na-kzn-8962",
+   "fellowship": "NA",
+   "name": "Pinetown Saturday",
+   "day": 6,
+   "time": "19:00",
+   "endTime": "20:15",
+   "address": "2 Maurice Nichols Rd, Hatton Estate, Pinetown, 3610, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.8247912,
+   "lng": 30.8658715,
+   "types": [
+    "Open",
+    "SPK",
+    "TOP"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/pinetown-saturday/"
   },
   {
    "id": "na-kzn-8964",
@@ -10863,25 +10851,44 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/durban-beach-sunday/"
   },
   {
-   "id": "na-kzn-8962",
+   "id": "na-kzn-8966",
    "fellowship": "NA",
-   "name": "Pinetown Saturday",
-   "day": 6,
-   "time": "19:00",
-   "endTime": "20:15",
-   "address": "2 Maurice Nichols Rd, Hatton Estate, Pinetown, 3610, South Africa",
+   "name": "Phoenix Sunday",
+   "day": 0,
+   "time": "11:30",
+   "endTime": "12:30",
+   "address": "132, 134 Southbury Ave, Eastbury, Phoenix, 4068, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.8247912,
-   "lng": 30.8658715,
+   "lat": -29.7073477,
+   "lng": 31.0270361,
+   "types": [
+    "JFT",
+    "Open"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/phoenix-sunday/"
+  },
+  {
+   "id": "na-kzn-8967",
+   "fellowship": "NA",
+   "name": "Hillcrest Sunday",
+   "day": 0,
+   "time": "16:00",
+   "endTime": "17:00",
+   "address": "1A Old Main Rd, Hilldene, Hillcrest, 3610, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.7889828,
+   "lng": 30.7746791,
    "types": [
     "Open",
-    "SPK",
     "TOP"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/pinetown-saturday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/hillcrest-sunday/"
   },
   {
    "id": "na-kzn-8960",
@@ -10925,26 +10932,6 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/ballito-saturday/"
   },
   {
-   "id": "na-kzn-8957",
-   "fellowship": "NA",
-   "name": "Tongaat Saturday",
-   "day": 6,
-   "time": "16:00",
-   "endTime": "17:00",
-   "address": "1 Victoria Ave, Gandhi`s Hill, oThongathi, 4400, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -29.5708341,
-   "lng": 31.1198791,
-   "types": [
-    "Closed",
-    "TOP"
-   ],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/tongaat-saturday/"
-  },
-  {
    "id": "na-kzn-8955",
    "fellowship": "NA",
    "name": "Redhill Saturday",
@@ -10965,25 +10952,24 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/redhill-friday/"
   },
   {
-   "id": "na-kzn-8954",
+   "id": "na-kzn-8957",
    "fellowship": "NA",
-   "name": "Umzinto Saturday",
+   "name": "Tongaat Saturday",
    "day": 6,
-   "time": "15:00",
-   "endTime": "16:00",
-   "address": "Ocean View Rd, Hazelwood, eMuziwezinto, 4200, South Africa",
+   "time": "16:00",
+   "endTime": "17:00",
+   "address": "1 Victoria Ave, Gandhi`s Hill, oThongathi, 4400, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -30.3008269,
-   "lng": 30.6732368,
+   "lat": -29.5708341,
+   "lng": 31.1198791,
    "types": [
-    "Open",
-    "SPK",
+    "Closed",
     "TOP"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/umzinto-saturday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/tongaat-saturday/"
   },
   {
    "id": "na-kzn-8952",
@@ -11007,16 +10993,16 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/phoenix-saturday/"
   },
   {
-   "id": "na-kzn-8950",
+   "id": "na-kzn-8954",
    "fellowship": "NA",
-   "name": "IsiZulu Saturday",
+   "name": "Umzinto Saturday",
    "day": 6,
-   "time": "14:00",
-   "endTime": "15:00",
-   "address": "2 Cathedral Rd, Durban Central, Durban, 4001, South Africa",
+   "time": "15:00",
+   "endTime": "16:00",
+   "address": "Ocean View Rd, Hazelwood, eMuziwezinto, 4200, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.8572211,
-   "lng": 31.015922,
+   "lat": -30.3008269,
+   "lng": 30.6732368,
    "types": [
     "Open",
     "SPK",
@@ -11025,7 +11011,7 @@
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/isizulu-saturday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/umzinto-saturday/"
   },
   {
    "id": "na-kzn-8948",
@@ -11050,6 +11036,27 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/sydenham-saturday/"
   },
   {
+   "id": "na-kzn-8950",
+   "fellowship": "NA",
+   "name": "IsiZulu Saturday",
+   "day": 6,
+   "time": "14:00",
+   "endTime": "15:00",
+   "address": "2 Cathedral Rd, Durban Central, Durban, 4001, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.8572211,
+   "lng": 31.015922,
+   "types": [
+    "Open",
+    "SPK",
+    "TOP"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/isizulu-saturday/"
+  },
+  {
    "id": "na-kzn-8946",
    "fellowship": "NA",
    "name": "Scottburgh Saturday",
@@ -11068,26 +11075,6 @@
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://na.org.za/kzn/meetings/scottburgh-saturday/"
-  },
-  {
-   "id": "na-kzn-8942",
-   "fellowship": "NA",
-   "name": "Sydenham Friday",
-   "day": 5,
-   "time": "19:30",
-   "endTime": "20:30",
-   "address": "Thekwini TVET College, 262 Daintree Ave, Asherville, Berea, 4091, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -29.8252369,
-   "lng": 30.9865979,
-   "types": [
-    "Open",
-    "TOP"
-   ],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/sydenham-friday/"
   },
   {
    "id": "na-kzn-8940",
@@ -11111,16 +11098,16 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/pmb-midlands-friday/"
   },
   {
-   "id": "na-kzn-8939",
+   "id": "na-kzn-8942",
    "fellowship": "NA",
-   "name": "Austerville Friday",
+   "name": "Sydenham Friday",
    "day": 5,
-   "time": "19:00",
-   "endTime": "20:00",
-   "address": "2 Petingo Grove, Austerville, Bluff, 4052, South Africa",
+   "time": "19:30",
+   "endTime": "20:30",
+   "address": "Thekwini TVET College, 262 Daintree Ave, Asherville, Berea, 4091, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.9409252,
-   "lng": 30.9809018,
+   "lat": -29.8252369,
+   "lng": 30.9865979,
    "types": [
     "Open",
     "TOP"
@@ -11128,27 +11115,27 @@
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/austerville-friday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/sydenham-friday/"
   },
   {
-   "id": "na-kzn-8938",
+   "id": "na-kzn-8935",
    "fellowship": "NA",
-   "name": "Phoenix Friday",
+   "name": "Howick Friday",
    "day": 5,
-   "time": "19:00",
-   "endTime": "20:30",
-   "address": "205 Canehaven Dr, Foresthaven, Phoenix, 4068, South Africa",
+   "time": "18:00",
+   "endTime": "19:00",
+   "address": "21 Buchanan St, Howick, 3290, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.6862367,
-   "lng": 31.017549,
+   "lat": -29.4772844,
+   "lng": 30.2192894,
    "types": [
     "Closed",
-    "Step"
+    "JFT"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/phoenix-friday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/howick-friday/"
   },
   {
    "id": "na-kzn-8937",
@@ -11172,56 +11159,36 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/musgrave-friday/"
   },
   {
-   "id": "na-kzn-8935",
+   "id": "na-kzn-8938",
    "fellowship": "NA",
-   "name": "Howick Friday",
+   "name": "Phoenix Friday",
    "day": 5,
-   "time": "18:00",
-   "endTime": "19:00",
-   "address": "21 Buchanan St, Howick, 3290, South Africa",
+   "time": "19:00",
+   "endTime": "20:30",
+   "address": "205 Canehaven Dr, Foresthaven, Phoenix, 4068, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.4772844,
-   "lng": 30.2192894,
+   "lat": -29.6862367,
+   "lng": 31.017549,
    "types": [
     "Closed",
-    "JFT"
+    "Step"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/howick-friday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/phoenix-friday/"
   },
   {
-   "id": "na-kzn-8934",
+   "id": "na-kzn-8939",
    "fellowship": "NA",
-   "name": "Salt Rock Friday Beach Meeting",
+   "name": "Austerville Friday",
    "day": 5,
-   "time": "18:00",
-   "endTime": "19:00",
-   "address": "Garden Rd, Umhlali Beach, Ballito, 4420, South Africa",
+   "time": "19:00",
+   "endTime": "20:00",
+   "address": "2 Petingo Grove, Austerville, Bluff, 4052, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.506328,
-   "lng": 31.2346767,
-   "types": [
-    "Open",
-    "SPAD"
-   ],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/friday-ballito-beach-meeting/"
-  },
-  {
-   "id": "na-kzn-8932",
-   "fellowship": "NA",
-   "name": "Scottburgh Friday",
-   "day": 5,
-   "time": "16:30",
-   "endTime": "17:30",
-   "address": "Ann Arbor Rd, Scottburgh South, Scottburgh, 4180, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -30.299018,
-   "lng": 30.746164,
+   "lat": -29.9409252,
+   "lng": 30.9809018,
    "types": [
     "Open",
     "TOP"
@@ -11229,7 +11196,27 @@
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/scottburgh-friday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/austerville-friday/"
+  },
+  {
+   "id": "na-kzn-8928",
+   "fellowship": "NA",
+   "name": "Together We Can - Fynnlands Group",
+   "day": 4,
+   "time": "19:30",
+   "endTime": "20:30",
+   "address": "Lighthouse Rd, Fynnlands, Bluff, 4052, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.903972,
+   "lng": 31.0267478,
+   "types": [
+    "Open",
+    "TOP"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/fynnlands-thursday/"
   },
   {
    "id": "na-kzn-8930",
@@ -11253,16 +11240,16 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/pmb-friday/"
   },
   {
-   "id": "na-kzn-8928",
+   "id": "na-kzn-8932",
    "fellowship": "NA",
-   "name": "Together We Can - Fynnlands Group",
-   "day": 4,
-   "time": "19:30",
-   "endTime": "20:30",
-   "address": "Lighthouse Rd, Fynnlands, Bluff, 4052, South Africa",
+   "name": "Scottburgh Friday",
+   "day": 5,
+   "time": "16:30",
+   "endTime": "17:30",
+   "address": "Ann Arbor Rd, Scottburgh South, Scottburgh, 4180, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.903972,
-   "lng": 31.0267478,
+   "lat": -30.299018,
+   "lng": 30.746164,
    "types": [
     "Open",
     "TOP"
@@ -11270,27 +11257,68 @@
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/fynnlands-thursday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/scottburgh-friday/"
   },
   {
-   "id": "na-kzn-8926",
+   "id": "na-kzn-8934",
    "fellowship": "NA",
-   "name": "Newlands West Thursday",
-   "day": 4,
-   "time": "19:30",
-   "endTime": "20:30",
-   "address": "Hilldale Dr & Jackscastle Ave, Steelcastle, Newlands West, 4037, South Africa",
+   "name": "Salt Rock Friday Beach Meeting",
+   "day": 5,
+   "time": "18:00",
+   "endTime": "19:00",
+   "address": "Garden Rd, Umhlali Beach, Ballito, 4420, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.7720071,
-   "lng": 30.9523272,
+   "lat": -29.506328,
+   "lng": 31.2346767,
    "types": [
+    "Open",
+    "SPAD"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/friday-ballito-beach-meeting/"
+  },
+  {
+   "id": "na-kzn-8918",
+   "fellowship": "NA",
+   "name": "Umhlali Thursday",
+   "day": 4,
+   "time": "19:00",
+   "endTime": "20:00",
+   "address": "Old Main Rd, Umhlali, oThongathi, 4390, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.4781671,
+   "lng": 31.2174232,
+   "types": [
+    "Closed",
+    "Literature"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/umhlali-tuesday-2/"
+  },
+  {
+   "id": "na-kzn-8922",
+   "fellowship": "NA",
+   "name": "Phoenix Thursday",
+   "day": 4,
+   "time": "19:00",
+   "endTime": "20:00",
+   "address": "70 Strandbrook Cres, Brookdale, Phoenix, 4068, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.6815596,
+   "lng": 31.0036641,
+   "types": [
+    "JFT",
     "Open",
     "TOP"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/newlands-west-thursday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/phoenix-thursday/"
   },
   {
    "id": "na-kzn-8924",
@@ -11315,45 +11343,24 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/thursday-queensburgh/"
   },
   {
-   "id": "na-kzn-8922",
+   "id": "na-kzn-8926",
    "fellowship": "NA",
-   "name": "Phoenix Thursday",
+   "name": "Newlands West Thursday",
    "day": 4,
-   "time": "19:00",
-   "endTime": "20:00",
-   "address": "70 Strandbrook Cres, Brookdale, Phoenix, 4068, South Africa",
+   "time": "19:30",
+   "endTime": "20:30",
+   "address": "Hilldale Dr & Jackscastle Ave, Steelcastle, Newlands West, 4037, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.6815596,
-   "lng": 31.0036641,
+   "lat": -29.7720071,
+   "lng": 30.9523272,
    "types": [
-    "JFT",
     "Open",
     "TOP"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/phoenix-thursday/"
-  },
-  {
-   "id": "na-kzn-8918",
-   "fellowship": "NA",
-   "name": "Umhlali Thursday",
-   "day": 4,
-   "time": "19:00",
-   "endTime": "20:00",
-   "address": "Old Main Rd, Umhlali, oThongathi, 4390, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -29.4781671,
-   "lng": 31.2174232,
-   "types": [
-    "Closed",
-    "Literature"
-   ],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/umhlali-tuesday-2/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/newlands-west-thursday/"
   },
   {
    "id": "na-kzn-8915",
@@ -11374,6 +11381,26 @@
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://na.org.za/kzn/meetings/margate-thursday/"
+  },
+  {
+   "id": "na-kzn-8911",
+   "fellowship": "NA",
+   "name": "Hillcrest Thursday",
+   "day": 4,
+   "time": "18:30",
+   "endTime": "19:30",
+   "address": "1A Old Main Rd, Hilldene, Hillcrest, 3610, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.7889828,
+   "lng": 30.7746791,
+   "types": [
+    "Literature",
+    "Open"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/hillcrest-thursday/"
   },
   {
    "id": "na-kzn-8913",
@@ -11397,26 +11424,6 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/umhlanga-thursday/"
   },
   {
-   "id": "na-kzn-8911",
-   "fellowship": "NA",
-   "name": "Hillcrest Thursday",
-   "day": 4,
-   "time": "18:30",
-   "endTime": "19:30",
-   "address": "1A Old Main Rd, Hilldene, Hillcrest, 3610, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -29.7889828,
-   "lng": 30.7746791,
-   "types": [
-    "Literature",
-    "Open"
-   ],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/hillcrest-thursday/"
-  },
-  {
    "id": "na-kzn-8909",
    "fellowship": "NA",
    "name": "NA PMB Group Wednesday",
@@ -11435,26 +11442,6 @@
    "online": false,
    "conferenceUrl": null,
    "sourceUrl": "https://na.org.za/kzn/meetings/pmb-wednesday/"
-  },
-  {
-   "id": "na-kzn-8907",
-   "fellowship": "NA",
-   "name": "Chatsworth Wednesday - Step Work",
-   "day": 3,
-   "time": "19:30",
-   "endTime": "20:45",
-   "address": "369 Lenny Naidu Dr, Bayview, Durban, 4092, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -29.9176092,
-   "lng": 30.9119898,
-   "types": [
-    "Closed",
-    "STEP"
-   ],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/chatsworth-wednesday-step-work/"
   },
   {
    "id": "na-kzn-8905",
@@ -11477,25 +11464,24 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/austerville-wednesday/"
   },
   {
-   "id": "na-kzn-8904",
+   "id": "na-kzn-8907",
    "fellowship": "NA",
-   "name": "Westville Wednesday",
+   "name": "Chatsworth Wednesday - Step Work",
    "day": 3,
-   "time": "19:00",
-   "endTime": "20:00",
-   "address": "38 Jan Hofmeyr Rd, Grayleigh, Westville, 3629, South Africa",
+   "time": "19:30",
+   "endTime": "20:45",
+   "address": "369 Lenny Naidu Dr, Bayview, Durban, 4092, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.832945,
-   "lng": 30.921567,
+   "lat": -29.9176092,
+   "lng": 30.9119898,
    "types": [
-    "Open",
-    "SPK",
-    "TOP"
+    "Closed",
+    "STEP"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/westville-wednesday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/chatsworth-wednesday-step-work/"
   },
   {
    "id": "na-kzn-8902",
@@ -11519,45 +11505,25 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/city-group-wednesday/"
   },
   {
-   "id": "na-kzn-8900",
+   "id": "na-kzn-8904",
    "fellowship": "NA",
-   "name": "Howick Wednesday",
+   "name": "Westville Wednesday",
    "day": 3,
-   "time": "18:00",
-   "endTime": "19:00",
-   "address": "21 Buchanan St, Howick, 3290, South Africa",
+   "time": "19:00",
+   "endTime": "20:00",
+   "address": "38 Jan Hofmeyr Rd, Grayleigh, Westville, 3629, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.4772844,
-   "lng": 30.2192894,
+   "lat": -29.832945,
+   "lng": 30.921567,
    "types": [
     "Open",
-    "TOP"
-   ],
-   "notes": "Please note that this meeting is now open to all.",
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/howick-wednesday-mens-meeting/"
-  },
-  {
-   "id": "na-kzn-8898",
-   "fellowship": "NA",
-   "name": "Vision of Hope Bluff Group",
-   "day": 2,
-   "time": "19:30",
-   "endTime": "20:45",
-   "address": "936 Bluff Rd, Bluff, Durban, 4052, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -29.9103546,
-   "lng": 31.0146652,
-   "types": [
-    "Open",
-    "Step",
+    "SPK",
     "TOP"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/bluff-tuesday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/westville-wednesday/"
   },
   {
    "id": "na-kzn-8896",
@@ -11581,24 +11547,45 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/redhill-tuesday/"
   },
   {
-   "id": "na-kzn-8894",
+   "id": "na-kzn-8898",
    "fellowship": "NA",
-   "name": "PMB Midlands Tuesday",
+   "name": "Vision of Hope Bluff Group",
    "day": 2,
    "time": "19:30",
-   "endTime": "20:30",
-   "address": "79 Larkspur Road, Belfort Estate, Pietermaritzburg, 3201, South Africa",
+   "endTime": "20:45",
+   "address": "936 Bluff Rd, Bluff, Durban, 4052, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.5569633,
-   "lng": 30.3854551,
+   "lat": -29.9103546,
+   "lng": 31.0146652,
    "types": [
     "Open",
+    "Step",
     "TOP"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/pmb-tuesday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/bluff-tuesday/"
+  },
+  {
+   "id": "na-kzn-8900",
+   "fellowship": "NA",
+   "name": "Howick Wednesday",
+   "day": 3,
+   "time": "18:00",
+   "endTime": "19:00",
+   "address": "21 Buchanan St, Howick, 3290, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.4772844,
+   "lng": 30.2192894,
+   "types": [
+    "Open",
+    "TOP"
+   ],
+   "notes": "Please note that this meeting is now open to all.",
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/howick-wednesday-mens-meeting/"
   },
   {
    "id": "na-kzn-8892",
@@ -11621,16 +11608,36 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/tongaat-tuesday/"
   },
   {
-   "id": "na-kzn-8890",
+   "id": "na-kzn-8894",
    "fellowship": "NA",
-   "name": "Pennington Tuesday",
+   "name": "PMB Midlands Tuesday",
+   "day": 2,
+   "time": "19:30",
+   "endTime": "20:30",
+   "address": "79 Larkspur Road, Belfort Estate, Pietermaritzburg, 3201, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.5569633,
+   "lng": 30.3854551,
+   "types": [
+    "Open",
+    "TOP"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/pmb-tuesday/"
+  },
+  {
+   "id": "na-kzn-8886",
+   "fellowship": "NA",
+   "name": "Umhlali Tuesday",
    "day": 2,
    "time": "19:00",
    "endTime": "20:00",
-   "address": "Gumtree Rd & Pennington Dr, Pennington, 4184, South Africa",
+   "address": "Old Main Rd, Umhlali, oThongathi, 4390, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -30.385178,
-   "lng": 30.694181,
+   "lat": -29.4781671,
+   "lng": 31.2174232,
    "types": [
     "JFT",
     "Open"
@@ -11638,7 +11645,7 @@
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/pennington-tuesday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/umhlali-tuesday/"
   },
   {
    "id": "na-kzn-8888",
@@ -11662,16 +11669,16 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/phoenix-tuesday/"
   },
   {
-   "id": "na-kzn-8886",
+   "id": "na-kzn-8890",
    "fellowship": "NA",
-   "name": "Umhlali Tuesday",
+   "name": "Pennington Tuesday",
    "day": 2,
    "time": "19:00",
    "endTime": "20:00",
-   "address": "Old Main Rd, Umhlali, oThongathi, 4390, South Africa",
+   "address": "Gumtree Rd & Pennington Dr, Pennington, 4184, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.4781671,
-   "lng": 31.2174232,
+   "lat": -30.385178,
+   "lng": 30.694181,
    "types": [
     "JFT",
     "Open"
@@ -11679,67 +11686,7 @@
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/umhlali-tuesday/"
-  },
-  {
-   "id": "na-kzn-8884",
-   "fellowship": "NA",
-   "name": "Amanzimtoti Tuesday",
-   "day": 2,
-   "time": "19:00",
-   "endTime": "20:00",
-   "address": "157 Kingsway Rd, eManzimtoti, 4126, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -30.0656018,
-   "lng": 30.8765551,
-   "types": [
-    "JFT",
-    "Open"
-   ],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/amanzimtoti-tuesday/"
-  },
-  {
-   "id": "na-kzn-8882",
-   "fellowship": "NA",
-   "name": "Newlands East Monday",
-   "day": 1,
-   "time": "19:30",
-   "endTime": "20:30",
-   "address": "Garrick Cres, Newlands East, 4037, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -29.7697848,
-   "lng": 30.983018,
-   "types": [
-    "Open",
-    "TOP"
-   ],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/newlands-east-monday/"
-  },
-  {
-   "id": "na-kzn-8880",
-   "fellowship": "NA",
-   "name": "Chatsworth Monday",
-   "day": 1,
-   "time": "19:30",
-   "endTime": "20:30",
-   "address": "14 Joyhurst St, Westcliff, Chatsworth, 4092, South Africa",
-   "region": "Kwazulu-Natal",
-   "lat": -29.9146577,
-   "lng": 30.8792426,
-   "types": [
-    "Open",
-    "TOP"
-   ],
-   "notes": null,
-   "online": false,
-   "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/chatsworth-monday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/pennington-tuesday/"
   },
   {
    "id": "na-kzn-8878",
@@ -11762,25 +11709,84 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/austerville-monday/"
   },
   {
-   "id": "na-kzn-8876",
+   "id": "na-kzn-8880",
    "fellowship": "NA",
-   "name": "Umbilo Monday",
+   "name": "Chatsworth Monday",
    "day": 1,
-   "time": "19:00",
-   "endTime": "20:00",
-   "address": "55 Bartle Rd, Umbilo, Berea, 4075, South Africa",
+   "time": "19:30",
+   "endTime": "20:30",
+   "address": "14 Joyhurst St, Westcliff, Chatsworth, 4092, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.8794501,
-   "lng": 30.9864428,
+   "lat": -29.9146577,
+   "lng": 30.8792426,
    "types": [
     "Open",
-    "SPK",
     "TOP"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/umbilo-monday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/chatsworth-monday/"
+  },
+  {
+   "id": "na-kzn-8882",
+   "fellowship": "NA",
+   "name": "Newlands East Monday",
+   "day": 1,
+   "time": "19:30",
+   "endTime": "20:30",
+   "address": "Garrick Cres, Newlands East, 4037, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.7697848,
+   "lng": 30.983018,
+   "types": [
+    "Open",
+    "TOP"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/newlands-east-monday/"
+  },
+  {
+   "id": "na-kzn-8884",
+   "fellowship": "NA",
+   "name": "Amanzimtoti Tuesday",
+   "day": 2,
+   "time": "19:00",
+   "endTime": "20:00",
+   "address": "157 Kingsway Rd, eManzimtoti, 4126, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -30.0656018,
+   "lng": 30.8765551,
+   "types": [
+    "JFT",
+    "Open"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/amanzimtoti-tuesday/"
+  },
+  {
+   "id": "na-kzn-8872",
+   "fellowship": "NA",
+   "name": "Durban North Monday",
+   "day": 1,
+   "time": "18:30",
+   "endTime": "19:30",
+   "address": "3 Swapo Rd, Durban North, 4051, South Africa",
+   "region": "Kwazulu-Natal",
+   "lat": -29.7842701,
+   "lng": 31.0385933,
+   "types": [
+    "Literature",
+    "Open"
+   ],
+   "notes": null,
+   "online": false,
+   "conferenceUrl": null,
+   "sourceUrl": "https://na.org.za/kzn/meetings/durban-north-monday/"
   },
   {
    "id": "na-kzn-8874",
@@ -11803,24 +11809,25 @@
    "sourceUrl": "https://na.org.za/kzn/meetings/phoenix-monday/"
   },
   {
-   "id": "na-kzn-8872",
+   "id": "na-kzn-8876",
    "fellowship": "NA",
-   "name": "Durban North Monday",
+   "name": "Umbilo Monday",
    "day": 1,
-   "time": "18:30",
-   "endTime": "19:30",
-   "address": "3 Swapo Rd, Durban North, 4051, South Africa",
+   "time": "19:00",
+   "endTime": "20:00",
+   "address": "55 Bartle Rd, Umbilo, Berea, 4075, South Africa",
    "region": "Kwazulu-Natal",
-   "lat": -29.7842701,
-   "lng": 31.0385933,
+   "lat": -29.8794501,
+   "lng": 30.9864428,
    "types": [
-    "Literature",
-    "Open"
+    "Open",
+    "SPK",
+    "TOP"
    ],
    "notes": null,
    "online": false,
    "conferenceUrl": null,
-   "sourceUrl": "https://na.org.za/kzn/meetings/durban-north-monday/"
+   "sourceUrl": "https://na.org.za/kzn/meetings/umbilo-monday/"
   },
   {
    "id": "na-pta-5838",
